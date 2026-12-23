@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Корзина — MOBILINE</title>
+<meta name="description" content="Корзина и демонстрационное оформление заказа в Mobiline.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f8f9fc">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Корзина — MOBILINE">
+<meta property="og:description" content="Корзина и демонстрационное оформление заказа в Mobiline.">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/shop.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="site-header" id="top">
+ <div class="container nav-row">
+ <a href="index.html" class="logo" aria-label="Mobiline — главная"><span class="logo-mark" aria-hidden="true">M</span> MOBI<span>LINE</span></a>
+ <button type="button" class="icon-button menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">☰</button>
+ <nav id="nav" aria-label="Главное меню"><ul><li><a href="index.html">Главная</a></li><li><a href="index.html#about">О магазине</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="index.html#gallery">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+ <div class="nav-actions"><button class="icon-button theme-toggle" type="button" aria-label="Переключить цветовую тему" aria-pressed="false"><span aria-hidden="true">☀</span></button><a class="cart-link" href="cart.html" aria-label="Корзина"><span aria-hidden="true">▣</span> <span class="cart-count">0</span></a></div>
+ </div>
+</header>
+<main id="main"><section class="container section"><h1>Корзина</h1><div class="cart-layout"><div><div id="cart-items" aria-live="polite"></div><p id="empty-cart">Корзина пока пуста. <a href="catalog.html">Перейти в каталог</a>.</p></div><aside class="order-summary"><h2>Ваш заказ</h2><p>Итого: <strong id="total">0 ₽</strong></p><form id="checkout" class="demo-form" data-message="Учебный заказ оформлен. Данные никуда не отправлены."><label for="customer">Имя</label><input id="customer" name="name" minlength="2" maxlength="60" required autocomplete="given-name"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" pattern="[+]?[0-9\s\(\)\-]{10,20}" title="10–20 символов: цифры, пробелы, скобки, плюс или дефис" required autocomplete="tel"><label for="order-email">Email</label><input id="order-email" name="email" type="email" required autocomplete="email"><label for="delivery">Способ получения</label><select id="delivery" name="delivery" required><option>Самовывоз</option><option>Доставка</option></select><button id="checkout-button" class="button" type="submit" disabled>Оформить заказ</button><p class="muted">Учебная форма, без отправки персональных данных.</p><p class="form-status" role="status"></p></form></aside></div></section></main>
+<footer class="site-footer"><div class="container footer-row"><div><a class="logo" href="index.html">MOBI<span>LINE</span></a><p>Учебный интернет-магазин · ЛР №2 · Вариант 5</p></div><nav aria-label="Дополнительные ссылки"><a href="catalog.html">Каталог</a><a href="contacts.html">Контакты</a><a href="email.html">Рассылка</a></nav><small>© 2026 Mobiline. Туров Максим Викторович, ИВТ-4.</small></div></footer>
+<button class="to-top icon-button" type="button" aria-label="Наверх" hidden>↑</button>
+<div class="toast" role="status" aria-live="polite"></div>
+</body></html>

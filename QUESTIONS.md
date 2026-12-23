@@ -1,0 +1,14 @@
+# Контрольные вопросы — ЛР №2
+Туров Максим Викторович, ИВТ-4, III курс. Вариант 5.
+
+1. CSS можно подключить внешним файлом через link, внутренним блоком style, атрибутом style у отдельного элемента и через @import из другой таблицы стилей.
+2. transform: none — отсутствие преобразования; matrix(), matrix3d() — матричное преобразование; translate(), translateX(), translateY(), translateZ(), translate3d() — перемещение; scale(), scaleX(), scaleY(), scaleZ(), scale3d() — масштабирование; rotate(), rotateX(), rotateY(), rotateZ(), rotate3d() — вращение; skew(), skewX(), skewY() — наклон; perspective() — перспектива. Функции можно объединять в списке, например transform: translateX(10px) rotate(15deg). Также допустимы общие значения CSS inherit, initial, unset, revert, revert-layer.
+3. Абсолютные единицы: px, cm, mm, Q, in, pt, pc. Относительные: em (от размера шрифта), rem (от корневого), ex, ch, lh, vw, vh, vmin, vmax, проценты (от соответствующей базы). Для углов — deg, rad, grad, turn; для времени — s, ms. Например font-size: 1.2rem; width: 80%; transition: 300ms.
+4. transition-property — изменяемое свойство; transition-duration — длительность; transition-timing-function — закон скорости (linear, ease, ease-in, ease-out, ease-in-out, cubic-bezier(), steps()); transition-delay — задержка. transition — сокращённая запись. Например transition: transform 0.4s ease-in-out.
+5. Наследование — некоторые свойства потомка получают значение родителя (например color). Каскад выбирает применяемое объявление по происхождению и важности, слоям, специфичности, близости области видимости и порядку записи. При равных условиях побеждает последнее.
+6. Блочная модель состоит из content, padding, border и margin. При box-sizing: content-box width задаёт ширину содержимого; border-box включает внутренние отступы и границу.
+7. Блочные элементы: div, section, p, h1. Обычно начинают новую строку и занимают доступную ширину. Строчные: span, a, strong, em. Размещаются в строке. display: block превращает строчный элемент в блочный; display: inline — наоборот; inline-block сочетает свойства.
+8. Медиа-запрос — правило применения CSS в зависимости от характеристик устройства или окна, например ширины viewport. Нужен для адаптивности и печати.
+9. Синтаксис: @media тип_носителя and (условие) { селектор { свойство: значение; } }. Например @media screen and (min-width: 768px) { .grid { display: grid; } }.
+10. Современные типы носителей: all — все; screen — экраны; print — печать. Ранее использовались speech, handheld, projection, tv, tty, braille, embossed, aural (устаревшие, не рекомендуются).
+11. and — одновременно все условия, not — отрицание, only — ограничение старых браузеров, запятая — логическое ИЛИ между запросами. Пример: @media (min-width: 768px) and (orientation: landscape) { ... }; @media print, (max-width: 600px) { ... }. В современном синтаксисе уровней Media Queries также есть or для сочетания условий.
